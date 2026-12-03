@@ -1,5 +1,5 @@
 import { define } from "@red-cup-engineering/computer-content-engineering-services-section/typed-resource-classification";
-import { presentedCategoryDiagram } from "@red-cup-engineering/computer-graph-serialization-engineering-services-section/presented-category";
+import { presentedCategoryDiagram } from "@red-cup-engineering/computer-content-graph-engineering-services-section/presented-category";
 import { element, serialize } from "./core.mjs";
 import { readXmlDocument } from "./document-read.mjs";
 

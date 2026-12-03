@@ -11,7 +11,7 @@ import {
 import {
   bytesToBase64, canonicalCarrier, coincides, decodeSemantic, semanticBytes, semanticId,
 } from "@red-cup-engineering/semiotic-content-address-system";
-import { imagePayload } from "@red-cup-engineering/computer-serialized-content-engineering-services-section/image-payload";
+import { imagePayload } from "@red-cup-engineering/computer-content-engineering-services-section/image-payload";
 import { document, element } from "../../index.mjs";
 import { readingMark, svgRoot } from "../index.mjs";
 import { dataCarrierMetadata, inspectPassiveSvg, PASSIVE_SVG_LIMITS, readSvgDataCarrier } from "../data-carrier.mjs";
