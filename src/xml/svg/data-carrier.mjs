@@ -1,7 +1,7 @@
 /** Exact-byte metadata and a bounded passive SVG image profile. This is not an SVG sanitizer. */
 import { element } from "../core.mjs";
 import { readXmlDocument } from "../document-read.mjs";
-import { imagePayload, IMAGE_PAYLOAD_PROFILE, IMAGE_PAYLOAD_LIMITS } from "@red-cup-engineering/computer-serialized-content-engineering-services-section/image-payload";
+import { imagePayload, IMAGE_PAYLOAD_PROFILE, IMAGE_PAYLOAD_LIMITS } from "@red-cup-engineering/computer-content-engineering-services-section/image-payload";
 
 const SVG = "http://www.w3.org/2000/svg";
 const XML = "http://www.w3.org/XML/1998/namespace";
