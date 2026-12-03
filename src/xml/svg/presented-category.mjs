@@ -1,5 +1,5 @@
 import { restrict } from "@red-cup-engineering/computer-content-engineering-services-section/typed-resource-classification";
-import { isPresentedCategoryDiagram } from "@red-cup-engineering/computer-graph-serialization-engineering-services-section/presented-category";
+import { isPresentedCategoryDiagram } from "@red-cup-engineering/computer-content-graph-engineering-services-section/presented-category";
 import { evidence } from "@red-cup-engineering/signcell";
 import { serialize, xmlProjector } from "../core.mjs";
 import { projectSvg as renderSvg, shapeMorphismRegistry } from "./index.mjs";
